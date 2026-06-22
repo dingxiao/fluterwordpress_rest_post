@@ -1,0 +1,20 @@
+name: wordpress_rest_post
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  http: ^1.2.0
+  flutter_html: ^3.0.0
+
+  # Optional
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  cached_network_image: ^3.4.1
